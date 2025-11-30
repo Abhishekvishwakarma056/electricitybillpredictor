@@ -206,4 +206,3 @@ with right:
 # Footer
 # ----------------------
 st.write("---")
-st.caption("Created by Utkarsh Gautam")
